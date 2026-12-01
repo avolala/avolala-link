@@ -25,6 +25,13 @@
  ],
  "shop": [
   {
+   "name": "巧連智學習館團購",
+   "url": "https://bsse.tw/bA3SG0",
+   "featured": true,
+   "cover": "assets/deals/qiaohu.jpg",
+   "feat_order": 0
+  },
+  {
    "name": "RICO baby濕紙巾",
    "url": "https://www.ricotw.com/xul1q5"
   },
