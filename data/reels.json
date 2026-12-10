@@ -12,12 +12,6 @@
   "kind": "post"
  },
  {
-  "title": "巧連智新品團",
-  "url": "https://www.instagram.com/p/DgsxnY6E52f/",
-  "thumb": "assets/reels/17960750670311955.jpg",
-  "kind": "post"
- },
- {
   "title": "懶人除蟎",
   "url": "https://www.instagram.com/reel/DgfTUQHoH8g/",
   "thumb": "assets/reels/18190507423426752.jpg",
@@ -33,6 +27,12 @@
   "title": "可愛定位器",
   "url": "https://www.instagram.com/reel/DfOO4HroNpn/",
   "thumb": "assets/reels/18025124027868711.jpg",
+  "kind": "reel"
+ },
+ {
+  "title": "童心星球",
+  "url": "https://www.instagram.com/reel/DdhLqG_zyxT/",
+  "thumb": "assets/reels/18073746554460908.jpg",
   "kind": "reel"
  }
 ]
